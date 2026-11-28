@@ -1,0 +1,61 @@
+/* 토끼밸리 공통 토큰: 예고 페이지와 위키가 함께 씁니다.
+   색은 마인크래프트의 지층(하늘, 잔디, 흙, 돌, 심층암)과 밀 이삭의 금빛에서 가져왔습니다. */
+:root {
+  --sky-1: #8ccbef;
+  --sky-2: #c9e8f7;
+  --sky-3: #fff3d3;
+  --sun: #ffd166;
+  --wheat: #e2ad3b;
+  --grass: #5c9e3c;
+  --grass-dark: #3f7d2a;
+  --grass-light: #7cbf55;
+  --dirt: #7b5434;
+  --dirt-dark: #5f4029;
+  --dirt-light: #93673f;
+  --stone: #6c6c6c;
+  --stone-dark: #575757;
+  --stone-light: #858585;
+  --deep: #26262b;
+  --oak: #c19a62;
+  --oak-dark: #7a5a32;
+  --ink: #1d2b22;
+  --ink-2: #4a5a4f;
+  --cream: #fbf5e6;
+  --rabbit: #f2a7b6;
+
+  --f-pixel: "Galmuri11", "Pretendard Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-pixel-mono: "GalmuriMono11", "Galmuri11", ui-monospace, monospace;
+  --f-body: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+
+  /* 16×16 타일을 두 배로 키워 쓰는 지층 무늬 */
+  --tile-dirt: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%237b5434'/%3E%3Cg fill='%235f4029'%3E%3Crect x='2' y='1' width='1' height='1'/%3E%3Crect x='9' y='2' width='2' height='1'/%3E%3Crect x='14' y='4' width='1' height='1'/%3E%3Crect x='5' y='6' width='1' height='2'/%3E%3Crect x='11' y='9' width='1' height='1'/%3E%3Crect x='1' y='11' width='2' height='1'/%3E%3Crect x='7' y='13' width='1' height='1'/%3E%3Crect x='13' y='14' width='2' height='1'/%3E%3C/g%3E%3Cg fill='%2393673f'%3E%3Crect x='6' y='2' width='1' height='1'/%3E%3Crect x='12' y='6' width='1' height='1'/%3E%3Crect x='3' y='8' width='1' height='1'/%3E%3Crect x='9' y='11' width='1' height='1'/%3E%3Crect x='4' y='14' width='1' height='1'/%3E%3Crect x='15' y='10' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E");
+  --tile-grass-edge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 8' shape-rendering='crispEdges'%3E%3Crect width='16' height='8' fill='%237b5434'/%3E%3Crect width='16' height='1' fill='%237cbf55'/%3E%3Crect y='1' width='16' height='2' fill='%235c9e3c'/%3E%3Cg fill='%233f7d2a'%3E%3Crect x='3' y='2' width='1' height='1'/%3E%3Crect x='10' y='2' width='1' height='1'/%3E%3Crect x='0' y='3' width='2' height='1'/%3E%3Crect x='4' y='3' width='3' height='1'/%3E%3Crect x='9' y='3' width='1' height='1'/%3E%3Crect x='12' y='3' width='2' height='1'/%3E%3Crect x='1' y='4' width='1' height='1'/%3E%3Crect x='5' y='4' width='1' height='1'/%3E%3Crect x='12' y='4' width='1' height='1'/%3E%3C/g%3E%3Cg fill='%235f4029'%3E%3Crect x='2' y='5' width='1' height='1'/%3E%3Crect x='8' y='6' width='1' height='1'/%3E%3Crect x='14' y='7' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E");
+  --tile-stone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%236c6c6c'/%3E%3Cg fill='%23595959'%3E%3Crect x='1' y='2' width='3' height='1'/%3E%3Crect x='9' y='1' width='1' height='2'/%3E%3Crect x='12' y='5' width='3' height='1'/%3E%3Crect x='4' y='7' width='2' height='1'/%3E%3Crect x='8' y='10' width='3' height='1'/%3E%3Crect x='1' y='12' width='1' height='2'/%3E%3Crect x='13' y='13' width='2' height='1'/%3E%3C/g%3E%3Cg fill='%237d7d7d'%3E%3Crect x='6' y='3' width='2' height='1'/%3E%3Crect x='14' y='8' width='1' height='1'/%3E%3Crect x='2' y='9' width='2' height='1'/%3E%3Crect x='10' y='14' width='2' height='1'/%3E%3C/g%3E%3C/svg%3E");
+  --tile-deep: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%2326262b'/%3E%3Cg fill='%231f1f23'%3E%3Crect x='0' y='3' width='6' height='1'/%3E%3Crect x='8' y='7' width='8' height='1'/%3E%3Crect x='2' y='11' width='5' height='1'/%3E%3Crect x='10' y='14' width='4' height='1'/%3E%3C/g%3E%3Cg fill='%232f2f35'%3E%3Crect x='9' y='2' width='3' height='1'/%3E%3Crect x='1' y='7' width='3' height='1'/%3E%3Crect x='12' y='11' width='2' height='1'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* 게임 메뉴 단추처럼 각진 단추 */
+.mc-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 60px; padding: 0 30px; min-width: min(100%, 320px);
+  font-family: var(--f-pixel); font-size: 1.125rem; line-height: 1.2; letter-spacing: 0;
+  color: #ffffff; text-decoration: none; text-shadow: 2px 2px 0 #3a3a3a;
+  background: #7b7b7b;
+  border: 3px solid #121212;
+  box-shadow: inset 3px 3px 0 #a9a9a9, inset -3px -4px 0 #4f4f4f;
+  cursor: pointer; user-select: none;
+  transition: background-color .12s, box-shadow .12s;
+}
+.mc-btn:hover { background: #6f9a4c; box-shadow: inset 3px 3px 0 #a5cd84, inset -3px -4px 0 #45692c; }
+.mc-btn:active { box-shadow: inset -3px -3px 0 #a5cd84, inset 3px 4px 0 #45692c; }
+.mc-btn:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+.mc-btn.is-disabled, .mc-btn.is-disabled:hover, .mc-btn.is-disabled:active {
+  background: #4a4a4a; color: #a3a3a3; text-shadow: none; cursor: not-allowed;
+  box-shadow: inset 3px 3px 0 #5d5d5d, inset -3px -4px 0 #383838;
+}
+.mc-btn .tag {
+  font-family: var(--f-pixel); font-size: .75rem; color: #e9e9e9; background: #2c2c2c; padding: 3px 7px 2px; text-shadow: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mc-btn { transition: none; }
+}
