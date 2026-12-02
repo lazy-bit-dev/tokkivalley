@@ -266,6 +266,7 @@ figure.fig img.sprite { image-rendering: pixelated; border-radius: 0; }
 a.mention { text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--meadow) 35%, transparent); padding-bottom: 1px; }
 a.mention:hover { border-bottom-color: var(--meadow); }
 a.mention .m-icon { margin-right: .2em; }
+.nav a .srv { margin-right: .3em; font-size: .9em; }
 a.ext::after { content: "↗"; font-size: .8em; margin-left: .15em; color: var(--ink-3); }
 time.date { font-variant-numeric: tabular-nums; }
 .file-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; font-size: .88rem; color: var(--ink-2); margin: 0 0 1em; background: var(--surface); }
@@ -610,7 +611,7 @@ a.card .k-sub { font-size: .84rem; color: var(--ink-2); line-height: 1.45; }
         box.innerHTML = "🔗 <b>" + esc(name) + "</b>";
       } else {
         box = document.createElement("div"); box.className = "file-chip";
-        box.innerHTML = "📎 <b>" + esc(name) + "</b> <span>Notion 첨부 파일 · 위키에는 싣지 않았습니다</span>";
+        box.innerHTML = "📎 <b>" + esc(name) + "</b> <span>첨부 파일 · 위키에는 싣지 않았습니다</span>";
       }
       el.replaceWith(box);
     });
@@ -714,7 +715,9 @@ a.card .k-sub { font-size: .84rem; color: var(--ink-2); line-height: 1.45; }
   function navList(list) {
     return list.map(function (p) {
       var t = splitTitle(p.title).main;
-      return '<li><a href="#' + p.id + '" data-id="' + p.id + '">' + esc(t) + "</a>" +
+      // 🐰 = 토끼밸리 서버에만 있는 쪽 (2026-12-02 위키 합치기)
+      var mark = p.icon === "🐰" ? '<span class="srv" title="토끼밸리 서버 전용">🐰</span>' : "";
+      return '<li><a href="#' + p.id + '" data-id="' + p.id + '">' + mark + esc(t) + "</a>" +
         (p.children.length ? "<ul>" + navList(p.children) + "</ul>" : "") + "</li>";
     }).join("");
   }
@@ -803,9 +806,9 @@ a.card .k-sub { font-size: .84rem; color: var(--ink-2); line-height: 1.45; }
     hero.innerHTML =
       '<div><p class="eyebrow">12월 12일 토요일 오후 3시 오픈</p>' +
       "<h1>토끼밸리<br><em>플레이어 위키</em></h1>" +
-      '<p class="lead">선릿 밸리 한국어 가이드와 토끼밸리 서버에서만 달라지는 내용을 한곳에 모았습니다. 농사, 주민과 상점, 계절, 코블몬, 레이드까지 필요한 문서를 바로 찾아 읽으세요.</p>' +
+      '<p class="lead">선릿 밸리 한국어 가이드에 토끼밸리 서버에서 달라지는 내용을 함께 적었습니다. 🐰가 붙은 쪽은 토끼밸리 서버에만 있는 내용입니다. 농사, 주민과 상점, 계절, 코블몬, 레이드까지 필요한 문서를 바로 찾아 읽으세요.</p>' +
       '<div class="stats"><span>문서 <b>' + total + "</b>개</span><span>분류 <b>" + root.children.length + "</b>개</span>" +
-      (W.latest ? "<span>Notion 기준 <b>" + esc(fmtDate(W.latest)) + "</b></span>" : "") + "</div></div>";
+      (W.latest ? "<span>마지막 고침 <b>" + esc(fmtDate(W.latest)) + "</b></span>" : "") + "</div></div>";
     if (cover) hero.appendChild(cover); else hero.firstElementChild.style.gridColumn = "1 / -1";
 
     var secTitle = document.createElement("h2");
@@ -863,7 +866,7 @@ a.card .k-sub { font-size: .84rem; color: var(--ink-2); line-height: 1.45; }
     var head = '<header class="page-head">' + (p.icon ? '<span class="icon" aria-hidden="true">' + esc(p.icon) + "</span>" : "") +
       "<h1>" + (num && p.parent === ROOT ? '<span class="s-num" style="font-family:var(--f-mono);font-size:.5em;color:var(--ink-3);vertical-align:middle;margin-right:.5em">' + num + "</span>" : "") +
       esc(stripNum(t.main)) + "</h1>" + (t.sub ? '<p class="deck">' + esc(t.sub) + "</p>" : "") +
-      (p.edited ? '<div class="meta">Notion에서 마지막으로 고친 날 ' + esc(fmtDate(p.edited)) + "</div>" : "") + "</header>";
+      (p.edited ? '<div class="meta">마지막으로 고친 날 ' + esc(fmtDate(p.edited)) + "</div>" : "") + "</header>";
     art.innerHTML = crumbs + head;
     var prose = body(p);
     art.appendChild(prose);
