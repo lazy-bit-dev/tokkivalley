@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>토끼밸리 런처 개인정보 처리 안내 | TokkiValley Launcher Privacy</title>
+<meta name="description" content="토끼밸리 런처가 플레이어의 PC에 무엇을 두고, 무엇을 어디로 보내는지 적은 개인정보 처리 안내">
+<meta name="theme-color" content="#8ccbef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="토끼밸리">
+<meta property="og:title" content="토끼밸리 런처 개인정보 처리 안내">
+<meta property="og:description" content="토끼밸리 런처가 PC에 두는 것과 PC 밖으로 보내는 것">
+<meta property="og:url" content="https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/">
+<link rel="canonical" href="https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/">
+<link rel="icon" href="../../assets/rabbit.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/doc.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="bar">
+  <a class="brand" href="../../"><img src="../../assets/rabbit.svg" alt="" width="32" height="32"><b>토끼밸리</b></a>
+  <nav class="links" aria-label="사이트">
+    <a href="../../">오픈 안내</a>
+    <a href="../../wiki/">위키</a>
+    <a href="../">런처</a>
+    <a href="./" aria-current="page">개인정보 처리 안내</a>
+  </nav>
+</header>
+
+<main id="main">
+  <p class="eyebrow">TokkiValley Launcher · Privacy</p>
+  <h1>토끼밸리 런처 개인정보 처리 안내</h1>
+  <p class="lead"><a href="../">토끼밸리 런처</a>(이하 "런처")가 플레이어의 PC에 무엇을 두고, 무엇을 어디로 보내는지 적습니다.</p>
+  <p class="meta">마지막으로 고친 날: 2026년 12월 6일<br>문의: Lazy_Bit, <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues (github.com/lazy-bit-dev/tokkivalley/issues)</a></p>
+
+  <h2>한눈에</h2>
+  <div class="box">
+    <ul>
+      <li>런처는 <strong>비밀번호를 받지 않습니다.</strong> 로그인은 마이크로소프트의 로그인 화면에서 합니다.</li>
+      <li>로그인에서 받은 토큰은 <strong>플레이어의 PC에만</strong> 둡니다. 토끼밸리 운영자에게 보내지 않습니다.</li>
+      <li>런처에는 <strong>사용 통계, 광고, 추적이 없습니다.</strong></li>
+      <li>런처가 연결하는 곳은 로그인(마이크로소프트·Xbox·마인크래프트 서비스), 파일 받기(토끼밸리 파일 저장소·Modrinth·모장·Forge), 토끼밸리 게임 서버입니다.</li>
+    </ul>
+  </div>
+
+  <h2>PC에 두는 것</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">자리</th><th scope="col">담긴 것</th></tr></thead>
+      <tbody>
+        <tr><td><code>%APPDATA%\TokkiValleyLauncher\</code></td><td>런처 설정(메모리, 창 크기 같은 것)과 <strong>로그인한 계정의 정보</strong>: 마인크래프트 닉네임, UUID, 마인크래프트 토큰, 마이크로소프트 리프레시 토큰, 각 토큰의 만료 시각. 런처의 바탕인 Electron이 쓰는 캐시 파일도 여기에 있습니다.</td></tr>
+        <tr><td><code>%APPDATA%\.tokkivalleylauncher\</code></td><td>게임 파일: 자바 런타임, 마인크래프트 파일, Forge, 서버에 맞춘 모드와 설정, 받은 판의 기록(<code>.tokki</code>), 치운 파일(<code>.tokki\removed</code>). 마인크래프트가 직접 쓰는 로그·스크린샷·게임 설정도 여기에 생깁니다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>토큰은 위 설정 파일에 들어 있습니다. 지금 판은 이 파일을 따로 암호화하지 않습니다. 이 PC의 Windows 계정에 들어올 수 있는 사람은 읽을 수 있으므로, 여러 사람이 같이 쓰는 PC에서는 다 쓴 뒤 로그아웃해 주세요.</li>
+    <li>런처에서 로그아웃하면 그 계정의 정보가 설정 파일에서 지워집니다.</li>
+  </ul>
+
+  <h2>PC 밖으로 보내는 것</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">받는 곳</th><th scope="col">언제</th><th scope="col">보내는 것</th></tr></thead>
+      <tbody>
+        <tr><td>마이크로소프트 (<code>login.microsoftonline.com</code>, <code>login.live.com</code> 등)</td><td>로그인할 때</td><td>로그인 화면에 넣는 것은 마이크로소프트가 직접 받습니다. 런처는 런처의 앱 ID와, 로그인 뒤 받은 일회용 코드·리프레시 토큰을 보내 토큰을 받습니다.</td></tr>
+        <tr><td>Xbox Live (<code>user.auth.xboxlive.com</code>, <code>xsts.auth.xboxlive.com</code>)</td><td>로그인할 때</td><td>마이크로소프트 토큰을 보내 Xbox 토큰을 받습니다.</td></tr>
+        <tr><td>마인크래프트 서비스 (<code>api.minecraftservices.com</code>)</td><td>로그인할 때</td><td>Xbox 토큰을 보내 마인크래프트 토큰을 받고, 그 토큰으로 정품 여부와 프로필(닉네임, UUID)을 확인합니다.</td></tr>
+        <tr><td>토끼밸리 파일 저장소 (<span class="tbd">주소는 정해지면 적습니다</span>)</td><td>런처를 켜고 [게임 시작]을 누를 때</td><td>받을 파일의 이름(서명한 목록, 모드와 설정 파일). 계정 정보와 토큰은 보내지 않습니다.</td></tr>
+        <tr><td>Modrinth (<code>cdn.modrinth.com</code>)</td><td>모드를 받을 때</td><td>받을 파일의 이름.</td></tr>
+        <tr><td>모장 (<code>piston-meta.mojang.com</code>, <code>piston-data.mojang.com</code>, <code>launchermeta.mojang.com</code>, <code>libraries.minecraft.net</code>, <code>resources.download.minecraft.net</code>)</td><td>처음 설치할 때와 파일이 모자랄 때</td><td>받을 파일의 이름(자바 런타임, 마인크래프트 파일).</td></tr>
+        <tr><td>Forge (<code>maven.minecraftforge.net</code>)</td><td>처음 설치할 때</td><td>받을 파일의 이름. Forge의 공식 설치기가 필요한 라이브러리도 직접 받습니다.</td></tr>
+        <tr><td>런처 업데이트 (<span class="tbd">주소는 쓰게 되면 적습니다</span>)</td><td>런처를 켤 때</td><td>새 판이 있는지 묻는 요청.</td></tr>
+        <tr><td>토끼밸리 게임 서버 (<span class="tbd">주소는 정해지면 적습니다</span>)</td><td>첫 화면을 볼 때, 게임에 들어갈 때</td><td>첫 화면의 서버 상태(접속 인원) 확인 요청. 게임에 들어간 뒤의 통신은 마인크래프트와 서버 사이의 것입니다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>모든 요청에는 보통의 인터넷 연결처럼 <strong>플레이어의 IP 주소</strong>가 함께 갑니다. 파일 저장소와 Modrinth 같은 곳에는 런처의 이름(<code>TokkiValleyLauncher-MRS</code>)도 함께 갑니다.</li>
+    <li>각 받는 곳이 그 정보를 어떻게 다루는지는 그곳의 개인정보 처리방침을 따릅니다(마이크로소프트·Xbox·마인크래프트 서비스는 마이크로소프트 개인정보처리방침).</li>
+  </ul>
+
+  <h2>보내지 않는 것</h2>
+  <ul>
+    <li>비밀번호(마이크로소프트 화면에만 넣습니다).</li>
+    <li>토큰과 계정 정보를 토끼밸리 운영자에게.</li>
+    <li>사용 통계, 오류 보고, 광고용 정보.</li>
+    <li>계정 그림 사이트(플레이어의 UUID로 그림을 받는 곳)와 디스코드. 런처에서 둘 다 꺼 두었습니다.</li>
+  </ul>
+
+  <h2>토끼밸리 운영자가 볼 수 있는 것</h2>
+  <ul>
+    <li>토끼밸리 파일 저장소와 런처 업데이트를 맡은 회사는 보통 접속 기록(IP 주소, 시각, 요청한 파일)을 남깁니다.</li>
+    <li>토끼밸리 운영자는 이 기록을 파일을 받지 못하는 문제를 해결할 때만 보고, 따로 모으거나 다른 곳에 주지 않습니다. 기록은 그 회사의 보관 기간이 지나면 지워집니다.</li>
+    <li>게임 서버의 기록(접속한 닉네임과 UUID, IP 주소, 채팅 등)은 런처가 아니라 서버 운영에 따른 것이며, 안내할 페이지는 <span class="tbd">정해지면 적습니다</span>.</li>
+  </ul>
+
+  <h2>지우는 법</h2>
+  <ol>
+    <li>런처에서 로그아웃합니다(계정 정보가 설정 파일에서 지워짐).</li>
+    <li>Windows 설정 → 앱에서 토끼밸리 런처를 지웁니다.</li>
+    <li><code>%APPDATA%\TokkiValleyLauncher\</code>와 <code>%APPDATA%\.tokkivalleylauncher\</code> 폴더를 지웁니다(게임 파일과 월드·설정도 함께 지워지므로 필요한 것은 먼저 옮겨 두세요).</li>
+    <li>런처에 준 동의를 거두려면 마이크로소프트 계정의 "앱 및 서비스"에서 토끼밸리 런처(<code>TokkiValley Launcher</code>)를 지웁니다.</li>
+  </ol>
+
+  <h2>문의</h2>
+  <p>Lazy_Bit, <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues (github.com/lazy-bit-dev/tokkivalley/issues)</a></p>
+  <p>이 안내가 바뀌면 이 페이지의 "마지막으로 고친 날"을 고칩니다.</p>
+
+  <div class="notice" role="note">
+    <p class="en" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+    <p class="ko">마인크래프트 공식 제품이 아닙니다. 모장(Mojang)이나 마이크로소프트(Microsoft)가 승인하거나 관련된 것이 아닙니다.</p>
+  </div>
+</main>
+
+<footer>
+  <p>토끼밸리 · 지인들과 함께하는 개인 마인크래프트 서버</p>
+  <p>Minecraft는 Mojang Studios의 상표입니다. 토끼밸리와 토끼밸리 런처는 Mojang, Microsoft와 관련이 없는 비공식 프로젝트입니다.</p>
+</footer>
+</body>
+</html>

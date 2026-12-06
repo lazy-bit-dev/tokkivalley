@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>토끼밸리 런처 | TokkiValley Launcher</title>
+<meta name="description" content="토끼밸리 서버 플레이어를 위한 Windows용 마인크래프트 런처의 소개. TokkiValley Launcher, a Windows launcher for the TokkiValley Minecraft server.">
+<meta name="theme-color" content="#8ccbef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="토끼밸리">
+<meta property="og:title" content="토끼밸리 런처">
+<meta property="og:description" content="토끼밸리 플레이어를 위한 Windows용 마인크래프트 런처가 하는 일과 하지 않는 일">
+<meta property="og:url" content="https://lazy-bit-dev.github.io/tokkivalley/launcher/">
+<link rel="canonical" href="https://lazy-bit-dev.github.io/tokkivalley/launcher/">
+<link rel="icon" href="../assets/rabbit.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/doc.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="bar">
+  <a class="brand" href="../"><img src="../assets/rabbit.svg" alt="" width="32" height="32"><b>토끼밸리</b></a>
+  <nav class="links" aria-label="사이트">
+    <a href="../">오픈 안내</a>
+    <a href="../wiki/">위키</a>
+    <a href="./" aria-current="page">런처</a>
+    <a href="privacy/">개인정보 처리 안내</a>
+  </nav>
+</header>
+
+<main id="main">
+  <p class="eyebrow">TokkiValley Launcher</p>
+  <h1>토끼밸리 런처</h1>
+  <p class="lead">토끼밸리 런처는 <strong>토끼밸리 플레이어를 위한 Windows용 마인크래프트 런처</strong>입니다. 토끼밸리는 지인끼리 하는 화이트리스트 마인크래프트 서버입니다(자바 에디션 1.20.1, Forge 모드팩).</p>
+
+  <div class="notice" role="note">
+    <p class="en" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+    <p class="ko">마인크래프트 공식 제품이 아닙니다. 모장(Mojang)이나 마이크로소프트(Microsoft)가 승인하거나 관련된 것이 아닙니다.</p>
+  </div>
+
+  <h2>런처가 하는 일</h2>
+  <ol>
+    <li><strong>로그인</strong>
+      <ul>
+        <li>플레이어 자신의 마이크로소프트 계정으로 로그인합니다.</li>
+        <li>로그인 화면은 마이크로소프트의 것입니다(런처 안의 작은 창). 비밀번호와 2단계 확인은 마이크로소프트 화면에만 넣습니다. 런처는 비밀번호를 보거나 받지 않습니다.</li>
+      </ul>
+    </li>
+    <li><strong>정품 확인</strong>
+      <ul>
+        <li>Xbox Live와 마인크래프트 서비스의 공식 절차로 마인크래프트 토큰을 받고, 그 계정이 마인크래프트: 자바 에디션을 가졌는지 확인합니다.</li>
+      </ul>
+    </li>
+    <li><strong>처음 한 번 설치</strong>
+      <ul>
+        <li>자바 런타임과 마인크래프트 1.20.1 파일을 모장에서 받습니다.</li>
+        <li>Forge 47.4.0은 Forge의 공식 설치기로 설치합니다.</li>
+      </ul>
+    </li>
+    <li><strong>서버에 맞는 파일 맞추기</strong>
+      <ul>
+        <li>서버에 들어가는 데 필요한 모드와 설정을 토끼밸리 파일 저장소와 Modrinth에서 받습니다.</li>
+        <li>받은 파일은 운영자가 서명한 목록과 해시로 확인한 뒤에만 놓습니다.</li>
+        <li>목록에서 빠진 파일과, 서버 판으로 되돌린 파일의 옛것은 지우지 않고 게임 폴더 안의 따로 된 곳(<code>.tokki\removed</code>)으로 옮겨 둡니다.</li>
+      </ul>
+    </li>
+    <li><strong>게임 켜기</strong>
+      <ul>
+        <li>정품 확인이 끝난 계정으로 마인크래프트를 켭니다.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h2>런처가 하지 않는 일</h2>
+  <ul>
+    <li>로그인, 정품 확인, 라이선스 확인을 건너뛰거나 끄지 않습니다. 토끼밸리 서버는 정품 인증(online mode)을 켠 채 운영합니다.</li>
+    <li>토큰을 토끼밸리 운영자에게 보내지 않습니다. 토큰은 플레이어의 PC에만 있습니다.</li>
+    <li>사용 통계, 광고, 추적이 없습니다.</li>
+    <li>계정 그림 사이트나 디스코드로 정보를 보내지 않습니다(둘 다 꺼 둠).</li>
+  </ul>
+  <p>무엇을 PC에 두고 무엇을 어디로 보내는지는 <a href="privacy/">개인정보 처리 안내</a>에 있습니다.</p>
+
+  <h2>만든 사람과 연락</h2>
+  <ul>
+    <li>운영: Lazy_Bit</li>
+    <li>문의: <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues (github.com/lazy-bit-dev/tokkivalley/issues)</a></li>
+  </ul>
+
+  <h2>바탕과 라이선스</h2>
+  <p>토끼밸리 런처는 Daniel Scalzi의 Helios Launcher를 바탕으로 하고, peunsu의 MRS Launcher의 한국어 작업을 이어 씁니다(두 저장소 모두 MIT 라이선스). helios-core(LGPL-3.0), Pretendard 글꼴(길형진, SIL Open Font License 1.1), Electron을 씁니다. 라이선스 글은 설치 폴더의 <code>licenses</code> 폴더에 있습니다.</p>
+
+  <h2>이용 조건</h2>
+  <ul>
+    <li>런처는 있는 그대로 제공됩니다(MIT 라이선스). 런처를 쓰다 생긴 문제는 토끼밸리 운영자에게 문의해 주세요.</li>
+    <li>마이크로소프트와 모장은 이 런처를 만들거나 승인하거나 지원하지 않으며, 이 런처의 사용에 책임이 없습니다.</li>
+    <li>마인크래프트의 사용은 마인크래프트 최종 사용자 라이선스 계약(EULA)과 마이크로소프트 서비스 계약을 따릅니다.</li>
+  </ul>
+
+  <section class="summary-en" lang="en" aria-labelledby="en-h">
+    <h2 id="en-h">English summary</h2>
+    <p><strong>TokkiValley Launcher</strong> is a small Windows launcher for TokkiValley, a private, whitelisted Minecraft: Java Edition server (1.20.1, Forge) played by a group of friends. It is based on the open-source Helios Launcher (MIT).</p>
+    <ul>
+      <li>Players sign in with their own Microsoft account on Microsoft's sign-in page, shown in a window inside the launcher. The launcher never sees or stores passwords.</li>
+      <li>It gets a Minecraft access token through the official Xbox Live and Minecraft services flow and checks that the account owns Minecraft: Java Edition before starting the game.</li>
+      <li>On first run it downloads the Java runtime and Minecraft 1.20.1 files from Mojang and installs Forge with the official Forge installer. It keeps the server's mod files in sync from our file storage and Modrinth, and verifies them against a signed list and hashes.</li>
+      <li>It does not bypass or disable authentication, ownership or license checks. The server runs in online mode.</li>
+      <li>Tokens stay on the player's PC and are never sent to us. No analytics, ads or tracking.</li>
+      <li>Operator: Lazy_Bit · Contact: <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues</a> · Privacy notice: <a href="https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/">https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/</a></li>
+    </ul>
+    <p><strong>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</strong> Microsoft and Mojang are not responsible for this launcher.</p>
+  </section>
+</main>
+
+<footer>
+  <p>토끼밸리 · 지인들과 함께하는 개인 마인크래프트 서버</p>
+  <p>Minecraft는 Mojang Studios의 상표입니다. 토끼밸리와 토끼밸리 런처는 Mojang, Microsoft와 관련이 없는 비공식 프로젝트입니다.</p>
+</footer>
+</body>
+</html>

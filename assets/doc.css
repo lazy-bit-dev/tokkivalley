@@ -1,0 +1,92 @@
+/* 토끼밸리 안내 문서(런처 소개, 개인정보 처리 안내)가 함께 쓰는 꼴.
+   색과 글꼴은 tokens.css에서, 위 막대와 잔디 가장자리는 위키와 같은 모양으로 둡니다. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--cream); color: var(--ink);
+  font-family: var(--f-body); font-size: 17px; line-height: 1.75; word-break: keep-all; overflow-wrap: anywhere;
+}
+a { color: #2f6b1f; text-underline-offset: 3px; }
+a:hover { color: #1f4f13; }
+:focus-visible { outline: 3px solid var(--wheat); outline-offset: 2px; }
+.skip { position: absolute; left: -9999px; top: 8px; z-index: 50; background: #ffffff; padding: 8px 12px; }
+.skip:focus { left: 8px; }
+
+/* ---------- 위 막대 ---------- */
+.bar {
+  position: relative; z-index: 2; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  min-height: 64px; padding: 10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));
+  background: linear-gradient(180deg, var(--sky-1), var(--sky-2));
+}
+.bar::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px; pointer-events: none;
+  background: var(--tile-grass-edge) 0 0 / 24px 12px repeat-x; image-rendering: pixelated;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); margin-right: auto; }
+.brand img { width: 32px; height: 32px; image-rendering: pixelated; filter: drop-shadow(2px 2px 0 rgba(29, 43, 34, .25)); }
+.brand b { font-family: var(--f-pixel); font-weight: 700; font-size: 1.3rem; line-height: 1; color: #ffffff; text-shadow: 2px 2px 0 var(--grass-dark); }
+.links { display: flex; gap: 8px; flex-wrap: wrap; }
+.links a {
+  display: inline-flex; align-items: center; height: 38px; padding: 0 12px;
+  font-family: var(--f-pixel); font-size: .86rem; color: #ffffff; text-decoration: none; text-shadow: 1px 1px 0 #3a3a3a;
+  background: #7b7b7b; border: 2px solid #121212; box-shadow: inset 2px 2px 0 #a9a9a9, inset -2px -3px 0 #4f4f4f;
+}
+.links a:hover { background: #6f9a4c; box-shadow: inset 2px 2px 0 #a5cd84, inset -2px -3px 0 #45692c; }
+.links a[aria-current="page"] { background: #3f7d2a; box-shadow: inset 2px 2px 0 #7cbf55, inset -2px -3px 0 #2c5a1d; }
+
+/* ---------- 본문 ---------- */
+main { max-width: 800px; margin: 0 auto; padding: 56px max(20px, env(safe-area-inset-right)) 72px max(20px, env(safe-area-inset-left)); }
+.eyebrow { margin: 0 0 6px; font-family: var(--f-pixel); font-size: .92rem; color: var(--grass-dark); }
+h1 { margin: 0; font-family: var(--f-pixel); font-weight: 700; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.2; letter-spacing: 0; }
+.lead { margin: 18px 0 0; font-size: 1.12rem; color: var(--ink-2); }
+.meta { margin: 14px 0 0; font-size: .95rem; color: var(--ink-2); }
+h2 {
+  margin: 2.4em 0 .7em; padding-bottom: .35em; border-bottom: 2px solid rgba(29, 43, 34, .14);
+  font-family: var(--f-body); font-weight: 800; font-size: 1.4rem; line-height: 1.35;
+}
+p, ul, ol { margin: 0 0 1em; }
+li { margin: .3em 0; }
+ol > li > ul { margin: .3em 0 .2em; }
+strong { font-weight: 700; }
+code {
+  font-family: var(--f-pixel-mono); font-size: .86em; background: rgba(123, 84, 52, .1);
+  padding: .1em .4em; border-radius: 4px; word-break: break-all;
+}
+
+/* 이용 지침의 고지: 영어 그대로, 잘 보이게 */
+.notice {
+  margin: 32px 0 0; padding: 20px 22px; color: #ffffff;
+  background: var(--tile-stone) 0 0 / 48px 48px; border: 3px solid #2a2a2a;
+  box-shadow: inset 3px 3px 0 #8b8b8b, inset -3px -3px 0 #3d3d3d;
+}
+.notice p { margin: 0; }
+.notice .en { font-family: var(--f-pixel); font-size: clamp(1rem, 2.4vw, 1.15rem); line-height: 1.55; letter-spacing: .01em; text-shadow: 2px 2px 0 #2a2a2a; }
+.notice .ko { margin-top: 10px; font-size: .98rem; color: #ececec; text-shadow: 1px 1px 0 #2a2a2a; }
+
+.box { margin: 0 0 1em; padding: 16px 18px; background: #ffffff; border: 1px solid rgba(29, 43, 34, .14); border-left: 5px solid var(--grass); }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.tbd { color: var(--ink-2); font-style: normal; background: rgba(226, 173, 59, .18); padding: 0 .3em; }
+
+.table-wrap { overflow-x: auto; margin: 0 0 1em; border: 1px solid rgba(29, 43, 34, .16); background: #ffffff; }
+table { border-collapse: collapse; width: 100%; font-size: .94rem; line-height: 1.6; }
+th, td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(29, 43, 34, .1); }
+th { background: rgba(92, 158, 60, .12); font-weight: 700; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+
+.summary-en { margin-top: 2.6em; padding: 22px 22px 8px; background: #ffffff; border: 1px solid rgba(29, 43, 34, .14); }
+.summary-en h2 { margin-top: 0; }
+
+/* ---------- 아래 ---------- */
+footer {
+  padding: 28px max(20px, env(safe-area-inset-right)) 36px max(20px, env(safe-area-inset-left));
+  background: var(--tile-deep) 0 0 / 64px 64px; color: #c9c9cf; font-size: .88rem; text-align: center;
+}
+footer p { margin: 0 auto 6px; max-width: 760px; }
+footer a { color: #e8e8ee; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  main { padding-top: 40px; }
+  .links a { height: 34px; padding: 0 10px; font-size: .8rem; }
+  th { white-space: normal; }
+}
