@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>토끼밸리 런처 개인정보 처리 안내 | TokkiValley Launcher Privacy</title>
+<meta name="description" content="토끼밸리 런처가 플레이어의 PC에 무엇을 두고, 무엇을 어디로 보내는지 적은 개인정보 처리 안내">
+<meta name="theme-color" content="#8ccbef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="토끼밸리">
+<meta property="og:title" content="토끼밸리 런처 개인정보 처리 안내">
+<meta property="og:description" content="토끼밸리 런처가 PC에 두는 것과 PC 밖으로 보내는 것">
+<meta property="og:url" content="https://lazy-bit-dev.github.io/tokkivalley/launcher/windows/privacy/">
+<link rel="canonical" href="https://lazy-bit-dev.github.io/tokkivalley/launcher/windows/privacy/">
+<link rel="icon" href="../../../assets/rabbit.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/doc.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="bar">
+  <a class="brand" href="../../../"><img src="../../../assets/rabbit.svg" alt="" width="32" height="32"><b>토끼밸리</b></a>
+  <nav class="links" aria-label="사이트">
+    <a href="../../../">오픈 안내</a>
+    <a href="../../../wiki/">위키</a>
+    <a href="../">런처</a>
+    <a href="./" aria-current="page">개인정보 처리 안내</a>
+  </nav>
+</header>
+
+<main id="main">
+  <p class="eyebrow">TokkiValley Launcher · Windows · Privacy</p>
+  <h1>토끼밸리 런처 개인정보 처리 안내</h1>
+  <p class="lead"><a href="../">토끼밸리 런처</a>(이하 "런처")가 플레이어의 PC에 무엇을 두고, 무엇을 어디로 보내는지 적습니다. 이 안내는 런처 1.1.0 기준입니다.</p>
+  <p class="meta">마지막으로 고친 날: 2026년 12월 7일<br>운영: Lazy_Bit<br>문의: 토끼밸리 디스코드에서 운영진에게 개인 메시지</p>
+
+  <h2>한눈에</h2>
+  <div class="box">
+    <ul>
+      <li>런처는 <strong>로그인을 하지 않습니다.</strong> 마이크로소프트 계정, 비밀번호, 토큰을 받거나 두지 않습니다. 로그인과 게임 켜기는 마인크래프트 공식 런처에서 합니다.</li>
+      <li>런처는 <strong>운영진에게 받은 초대 코드를 넣어야</strong> 씁니다. 넣어 둔 초대 코드가 없으면 아래의 어느 곳에도 연결하지 않습니다.</li>
+      <li>런처는 파일을 <strong>받기만</strong> 합니다. 플레이어의 정보나 PC의 파일 목록을 올리지 않습니다.</li>
+      <li>런처에는 <strong>사용 통계, 광고, 추적이 없습니다.</strong></li>
+      <li>런처가 연결하는 곳은 토끼밸리 파일 저장소, Modrinth, 모장, Forge입니다. 처음 설치할 때는 Forge의 공식 설치기가 모장과 Forge의 미러에서 마인크래프트 파일을 직접 받습니다.</li>
+    </ul>
+  </div>
+
+  <h2>PC에 두는 것</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">자리</th><th scope="col">담긴 것</th></tr></thead>
+      <tbody>
+        <tr><td><code>%APPDATA%\TokkiValleyLauncher\</code></td><td>런처 설정(<code>settings.json</code>: 고른 게임 폴더, 파일 저장소 주소, 앞서 받은 목록의 판, 메모리 설정, 공식 런처 폴더, 넣은 초대 코드), 런처 기록(<code>launcher.log</code>), 자바 런타임(<code>runtime\</code>), Forge 설치기(<code>cache\</code>), 고치기 전의 공식 런처 프로필 파일(<code>backups\</code>)</td></tr>
+        <tr><td><code>%APPDATA%\TokkiValleyLauncher\game\</code><br>(새로 설치할 때의 기본 자리. 다른 빈 폴더를 고를 수 있습니다)</td><td>게임 파일: 팩과 토끼밸리의 모드·설정·리소스 팩, 받은 판의 기록(<code>.tokki</code>), 치운 파일(<code>.tokki\removed</code>). 마인크래프트가 직접 쓰는 로그·스크린샷·게임 설정도 여기에 생깁니다.</td></tr>
+        <tr><td>마인크래프트 공식 런처의 폴더<br>(보통 <code>%APPDATA%\.minecraft\</code>)</td><td>"토끼밸리" 프로필 하나(마인크래프트 판, 게임 폴더, 자바, 메모리). Forge 설치기가 놓는 마인크래프트 1.20.1과 Forge의 파일(<code>versions\</code>, <code>libraries\</code>). 다른 프로필은 건드리지 않습니다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>초대 코드는 Windows의 기능으로 잠가 둡니다. 같은 PC의 다른 Windows 사용자나 다른 PC에서는 풀리지 않고, 설정 파일과 기록에 글로 남지 않습니다.</li>
+    <li>런처 기록에는 받은 파일과 그 주소, 폴더의 경로가 남습니다. 경로에는 Windows 사용자 이름이 들어갈 수 있습니다. 기록은 2MB를 넘으면 앞의 것 하나만 남기고 새로 씁니다.</li>
+    <li>레지스트리, 바로 가기, 자동 시작, 서비스는 만들지 않습니다.</li>
+  </ul>
+
+  <h2>PC 밖으로 보내는 것</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">받는 곳</th><th scope="col">언제</th><th scope="col">보내는 것</th></tr></thead>
+      <tbody>
+        <tr><td>토끼밸리 파일 저장소 (Cloudflare R2, <code>*.r2.dev</code>)</td><td>런처를 켤 때, [다시 확인]을 누를 때</td><td>파일 목록과 런처 정보를 받는 요청</td></tr>
+        <tr><td>〃</td><td>파일을 맞추거나 새로 설치할 때(받을 파일이 있을 때만)</td><td>받을 파일의 이름(모드, 설정, 리소스 팩). 초대 코드가 맞으면 암호화된 파일도 받습니다. 초대 코드 자체는 보내지 않습니다.</td></tr>
+        <tr><td>〃</td><td>런처의 새 판이 있을 때</td><td>새 런처 파일을 받는 요청</td></tr>
+        <tr><td>Modrinth (<code>cdn.modrinth.com</code>)</td><td>파일을 맞추거나 새로 설치할 때</td><td>받을 파일의 이름</td></tr>
+        <tr><td>모장 (<code>piston-meta.mojang.com</code>, <code>piston-data.mojang.com</code>)</td><td>처음 설치할 때(자바 런타임이 없거나 바뀌었을 때)</td><td>받을 파일의 이름(자바 런타임)</td></tr>
+        <tr><td>Forge (<code>maven.minecraftforge.net</code>)</td><td>처음 설치할 때</td><td>받을 파일의 이름(Forge 공식 설치기)</td></tr>
+        <tr><td>Forge 공식 설치기가 직접 받는 곳: 모장(<code>piston-data.mojang.com</code>, <code>libraries.minecraft.net</code>)과 Forge가 정한 미러(2026년 12월에는 <code>maven.creeperhost.net</code>)</td><td>처음 설치할 때</td><td>받을 파일의 이름(마인크래프트 1.20.1 본체와 라이브러리)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>위의 연결은 모두 초대 코드를 넣어 둔 때만 합니다. 넣은 코드가 맞지 않으면 파일 저장소에서 파일 목록과 런처 정보(런처의 새 판이 있으면 그 파일)만 받고, 다른 파일은 받지 않습니다.</li>
+    <li>모든 요청에는 보통의 인터넷 연결처럼 <strong>플레이어의 IP 주소</strong>가 함께 갑니다. 런처가 직접 하는 요청에는 런처의 이름과 판(<code>TokkiValleyLauncher/1.1.0</code>)도 함께 갑니다.</li>
+    <li>설치를 마치면 런처는 마인크래프트 공식 런처를 엽니다. 그 뒤의 로그인, 게임 파일 확인, 게임 켜기, 토끼밸리 서버 접속은 공식 런처와 게임이 마이크로소프트·모장·게임 서버와 하는 통신이며 토끼밸리 런처는 끼지 않습니다.</li>
+    <li>직접 받아야 하는 파일에서 [페이지 열기]를 누르면 플레이어의 브라우저가 모드 배포 사이트의 페이지를 엽니다. 런처가 그 페이지를 부르지는 않습니다.</li>
+    <li>각 받는 곳이 그 정보를 어떻게 다루는지는 그곳의 개인정보 처리방침을 따릅니다.</li>
+  </ul>
+
+  <h2>보내지 않는 것</h2>
+  <ul>
+    <li>계정 정보, 비밀번호, 토큰(런처는 로그인을 하지 않습니다).</li>
+    <li>초대 코드(PC 안에서 파일을 푸는 데만 씁니다).</li>
+    <li>게임 폴더의 파일 목록, 기기를 가리는 식별자, 쿠키.</li>
+    <li>사용 통계, 오류 보고, 광고용 정보.</li>
+  </ul>
+
+  <h2>토끼밸리 운영자가 볼 수 있는 것</h2>
+  <ul>
+    <li>파일 저장소를 맡은 회사(Cloudflare)는 접속 기록(IP 주소, 시각, 요청한 파일)을 남길 수 있습니다.</li>
+    <li>운영진은 플레이어별 접속 기록을 따로 모으거나 보관하지 않습니다. 받기에 문제가 생겼을 때만 저장소의 요청 수 같은 합계를 봅니다. 저장소를 맡은 회사가 남기는 기록은 그 회사의 방침을 따릅니다.</li>
+    <li>초대 코드의 표(받은 사람의 이름과 코드)는 파일 저장소에 올리지 않습니다. 저장소의 공개 목록에는 이름이 들어가지 않습니다.</li>
+    <li>게임 서버의 기록(접속한 닉네임과 UUID, IP 주소, 채팅 등)은 런처가 아니라 서버 운영에 따른 것이며, 안내할 페이지는 <span class="tbd">정해지면 적습니다</span>.</li>
+  </ul>
+
+  <h2>초대 코드</h2>
+  <ul>
+    <li>토끼밸리 런처는 초대 코드를 넣어야 쓸 수 있습니다.</li>
+    <li>초대 코드는 운영진에게 디스코드 개인 메시지로 요청합니다. 받은 코드는 다른 사람과 나누지 말아 주세요.</li>
+    <li>넣은 코드는 이 PC의 이 Windows 사용자만 풀 수 있게 잠가 둡니다.</li>
+    <li>지우려면 런처의 [초대 코드…]에서 [지우기]를 누릅니다.</li>
+    <li>운영진이 코드를 더 쓸 수 없게 하면, 다음 목록부터 그 코드로는 새 파일을 받지 못합니다. 이미 받은 파일은 PC에 남습니다.</li>
+  </ul>
+
+  <h2>지우는 법</h2>
+  <ol>
+    <li>초대 코드를 넣었다면 런처의 [초대 코드…]에서 [지우기]를 누릅니다.</li>
+    <li>런처를 끄고 런처 파일(exe)을 지웁니다.</li>
+    <li><code>%APPDATA%\TokkiValleyLauncher\</code> 폴더를 지웁니다. 새로 설치한 게임 폴더의 기본 자리도 이 안에 있으므로, 남길 스크린샷이나 월드는 먼저 옮겨 두세요.</li>
+    <li>마인크래프트 공식 런처에서 "토끼밸리" 설치를 지웁니다. 공식 런처 폴더의 Forge 파일(<code>versions\1.20.1-forge-47.4.0</code> 등)은 다른 Forge 설치와 함께 쓰일 수 있으니 필요할 때만 지웁니다.</li>
+    <li>이미 깐 인스턴스를 골라 파일을 맞췄다면 그 게임 폴더의 <code>.tokki\</code>를 지웁니다.</li>
+  </ol>
+
+  <h2>문의</h2>
+  <p>운영: Lazy_Bit / 문의: 토끼밸리 디스코드에서 운영진에게 개인 메시지</p>
+  <p>이 안내가 바뀌면 이 페이지의 "마지막으로 고친 날"을 고칩니다.</p>
+
+  <div class="notice" role="note">
+    <p class="en" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+    <p class="ko">마인크래프트 공식 제품이 아닙니다. 모장(Mojang)이나 마이크로소프트(Microsoft)가 승인하거나 관련된 것이 아닙니다.</p>
+  </div>
+</main>
+
+<footer>
+  <p>토끼밸리 · 지인들과 함께하는 개인 마인크래프트 서버</p>
+  <p>Minecraft는 Mojang Studios의 상표입니다. 토끼밸리와 토끼밸리 런처는 Mojang, Microsoft와 관련이 없는 비공식 프로젝트입니다.</p>
+</footer>
+</body>
+</html>

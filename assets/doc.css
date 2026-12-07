@@ -90,3 +90,23 @@ footer a { color: #e8e8ee; }
   .links a { height: 34px; padding: 0 10px; font-size: .8rem; }
   th { white-space: normal; }
 }
+
+/* ---------- 내려받기 (런처 소개) ---------- */
+h3 { margin: 1.8em 0 .5em; font-weight: 800; font-size: 1.12rem; line-height: 1.4; }
+.dl { margin: 0 0 1.2em; padding: 20px 22px 18px; background: #ffffff; border: 1px solid rgba(29, 43, 34, .16); border-top: 5px solid var(--grass); }
+.dl p { margin: 0; }
+.dl-name { font-size: 1.05rem; }
+.dl-go { margin: 14px 0 0 !important; }
+.dl-btn {
+  display: inline-flex; align-items: center; min-height: 50px; padding: 0 22px;
+  font-family: var(--f-pixel); font-size: 1.05rem; color: #ffffff; text-decoration: none; text-shadow: 1px 1px 0 #2c5a1d;
+  background: #3f7d2a; border: 2px solid #121212; box-shadow: inset 2px 2px 0 #7cbf55, inset -2px -3px 0 #2c5a1d;
+}
+.dl-btn:hover { color: #ffffff; background: #4a8f33; }
+.dl-meta { margin-top: 12px !important; font-size: .95rem; color: var(--ink-2); }
+.dl-hash { margin-top: 16px !important; font-size: .9rem; font-weight: 700; }
+.dl-hash + code, code.block {
+  display: block; margin: 6px 0 0; padding: 10px 12px; font-size: .92rem; line-height: 1.55; border-radius: 0;
+  background: rgba(123, 84, 52, .08); border: 1px solid rgba(123, 84, 52, .22);
+}
+code.block { margin: 0 0 1em; word-break: normal; overflow-x: auto; white-space: pre; }
