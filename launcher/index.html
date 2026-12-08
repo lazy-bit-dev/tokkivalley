@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>토끼밸리 런처 | TokkiValley Launcher</title>
-<meta name="description" content="토끼밸리 서버 플레이어를 위한 Windows용 마인크래프트 런처의 소개. TokkiValley Launcher, a Windows launcher for the TokkiValley Minecraft server.">
+<meta name="description" content="토끼밸리 서버에 들어가는 Windows 프로그램. 런처 안에서 마이크로소프트 계정으로 로그인하고, 필요한 파일을 받아 게임을 켭니다. TokkiValley Launcher for the TokkiValley Minecraft server.">
 <meta name="theme-color" content="#8ccbef">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="토끼밸리">
 <meta property="og:title" content="토끼밸리 런처">
-<meta property="og:description" content="토끼밸리 플레이어를 위한 Windows용 마인크래프트 런처가 하는 일과 하지 않는 일">
+<meta property="og:description" content="토끼밸리 서버에 들어가는 Windows 프로그램의 내려받기와 안내">
 <meta property="og:url" content="https://lazy-bit-dev.github.io/tokkivalley/launcher/">
 <link rel="canonical" href="https://lazy-bit-dev.github.io/tokkivalley/launcher/">
 <link rel="icon" href="../assets/rabbit.svg" type="image/svg+xml">
@@ -32,84 +32,117 @@
 </header>
 
 <main id="main">
-  <p class="eyebrow">TokkiValley Launcher</p>
+  <p class="eyebrow">TokkiValley Launcher · Windows</p>
   <h1>토끼밸리 런처</h1>
-  <p class="lead">토끼밸리 런처는 <strong>토끼밸리 플레이어를 위한 Windows용 마인크래프트 런처</strong>입니다. 토끼밸리는 지인끼리 하는 화이트리스트 마인크래프트 서버입니다(자바 에디션 1.20.1, Forge 모드팩).</p>
-  <p class="meta">지금 내려받을 수 있는 토끼밸리 런처(Windows)는 <a href="windows/">이 페이지</a>에 있습니다.</p>
+  <p class="lead">토끼밸리 런처는 <strong>토끼밸리 서버에 들어가는 Windows 프로그램</strong>입니다. 런처 안에서 마이크로소프트 계정으로 로그인하고, 서버에 필요한 파일을 받아 게임을 켭니다. 마인크래프트 공식 런처는 필요 없습니다.</p>
+  <p class="meta">토끼밸리는 지인들과 함께하는 개인 마인크래프트 서버입니다(자바 에디션 1.20.1, Forge 모드팩).</p>
 
   <div class="notice" role="note">
     <p class="en" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
     <p class="ko">마인크래프트 공식 제품이 아닙니다. 모장(Mojang)이나 마이크로소프트(Microsoft)가 승인하거나 관련된 것이 아닙니다.</p>
   </div>
 
-  <h2>런처가 하는 일</h2>
+  <h2 id="download">내려받기</h2>
+  <div class="dl">
+    <p class="dl-name"><strong>토끼밸리 런처 2.0.1</strong> · Windows 10·11 (64비트)</p>
+    <p class="dl-go"><a class="dl-btn" href="https://update.tokkivalley.cloud/launcher/app/c1192ddea3af71991920248196570655573dd5b2e113851c6e6baf0a39ce08ab/TokkiValleyLauncher-setup-2.0.1.exe">설치 파일 내려받기</a></p>
+    <p class="dl-meta">TokkiValleyLauncher-setup-2.0.1.exe · 105,939,260바이트(약 101MB) · 관리자 권한이 필요 없습니다</p>
+    <p class="dl-meta">운영진에게 받은 <a href="#invite">초대 코드</a>를 넣어야 쓸 수 있습니다.</p>
+    <p class="dl-hash">SHA-256</p>
+    <code>c1192ddea3af71991920248196570655573dd5b2e113851c6e6baf0a39ce08ab</code>
+  </div>
+
+  <h3>받은 파일 확인하기</h3>
+  <p>받은 파일이 이 페이지의 파일과 같은지 보려면, 파일이 있는 폴더에서 PowerShell을 열고 아래 명령을 넣으세요. 파일 이름이 다르면 그 이름으로 바꿔 넣습니다. 나온 <code>Hash</code> 값이 위의 SHA-256 값과 같으면 같은 파일입니다. 대문자와 소문자는 달라도 됩니다.</p>
+  <code class="block">Get-FileHash .\TokkiValleyLauncher-setup-2.0.1.exe -Algorithm SHA256</code>
+
+  <h3>처음 켤 때</h3>
+  <ul>
+    <li>이 런처에는 코드 서명이 없습니다. 설치 파일을 처음 켤 때 <strong>"Windows의 PC 보호"</strong> 창이 나오면 <strong>[추가 정보]</strong>를 누른 뒤 <strong>[실행]</strong>을 누르세요. 서명 비용을 들이지 않은 개인 서버용 프로그램이라 나오는 창입니다.</li>
+    <li>Windows 11의 <strong>스마트 앱 컨트롤</strong>이 켜진 PC에서는 서명이 없는 프로그램이 막혀 런처가 켜지지 않을 수 있습니다. 그럴 때는 토끼밸리 디스코드에서 운영진에게 개인 메시지로 파일 묶음을 요청해 주세요.</li>
+  </ul>
+
+  <h3>필요한 것</h3>
+  <ul>
+    <li>Windows 10 또는 11(64비트). macOS와 리눅스 판은 없습니다.</li>
+    <li>마인크래프트: 자바 에디션을 가진 마이크로소프트 계정. Xbox 프로필이 없는 계정은 로그인 중에 프로필을 만들라는 화면이 나올 수 있습니다.</li>
+    <li>운영진에게 받은 초대 코드.</li>
+  </ul>
+
+  <h2 id="start">시작하기</h2>
   <ol>
-    <li><strong>로그인</strong>
-      <ul>
-        <li>플레이어 자신의 마이크로소프트 계정으로 로그인합니다.</li>
-        <li>로그인 화면은 마이크로소프트의 것입니다(런처 안의 작은 창). 비밀번호와 2단계 확인은 마이크로소프트 화면에만 넣습니다. 런처는 비밀번호를 보거나 받지 않습니다.</li>
-      </ul>
-    </li>
-    <li><strong>정품 확인</strong>
-      <ul>
-        <li>Xbox Live와 마인크래프트 서비스의 공식 절차로 마인크래프트 토큰을 받고, 그 계정이 마인크래프트: 자바 에디션을 가졌는지 확인합니다.</li>
-      </ul>
-    </li>
-    <li><strong>처음 한 번 설치</strong>
-      <ul>
-        <li>자바 런타임과 마인크래프트 1.20.1 파일을 모장에서 받습니다.</li>
-        <li>Forge 47.4.0은 Forge의 공식 설치기로 설치합니다.</li>
-      </ul>
-    </li>
-    <li><strong>서버에 맞는 파일 맞추기</strong>
-      <ul>
-        <li>서버에 들어가는 데 필요한 모드와 설정을 토끼밸리 파일 저장소와 Modrinth에서 받습니다.</li>
-        <li>받은 파일은 운영자가 서명한 목록과 해시로 확인한 뒤에만 놓습니다.</li>
-        <li>목록에서 빠진 파일과, 서버 판으로 되돌린 파일의 옛것은 지우지 않고 게임 폴더 안의 따로 된 곳(<code>.tokki\removed</code>)으로 옮겨 둡니다.</li>
-      </ul>
-    </li>
-    <li><strong>게임 켜기</strong>
-      <ul>
-        <li>정품 확인이 끝난 계정으로 마인크래프트를 켭니다.</li>
-      </ul>
-    </li>
+    <li>받은 설치 파일을 켜고 안내대로 설치합니다. 설치할 폴더를 고를 수 있습니다. 바탕화면과 시작 메뉴에 "토끼밸리 런처"가 생깁니다.</li>
+    <li>런처를 켜고 <strong>[계속]</strong>을 누릅니다.</li>
+    <li><strong>[Microsoft 계정으로 로그인]</strong>을 누르고, 런처 안에 뜨는 마이크로소프트 창에서 로그인합니다. 비밀번호는 마이크로소프트 화면에만 넣습니다.</li>
+    <li><strong>[초대 코드 입력]</strong>을 누르고 운영진에게 받은 코드를 넣습니다. 코드가 맞으면 알림 창이 뜹니다.</li>
+    <li><strong>[게임 시작]</strong>을 누릅니다. 처음에는 서버에 필요한 파일(약 900MB)을 받고 자바와 Forge를 설치하느라 몇 분 걸립니다.</li>
+    <li>게임이 켜지면 토끼밸리 서버로 바로 들어갑니다. 바로 들어가기는 런처의 설정 → 마인크래프트 탭에서 끌 수 있습니다.</li>
   </ol>
+  <ul>
+    <li>런처는 게임의 서버 목록 맨 위에도 토끼밸리 서버를 넣어 둡니다. 플레이어가 더한 서버는 그대로 둡니다.</li>
+    <li>받은 파일은 운영진이 서명한 목록과 크기·SHA-256을 맞춰 본 뒤에만 놓습니다. 목록에서 빠진 파일과 옛 판의 파일은 지우지 않고 게임 폴더 안의 <code>.tokki\removed</code>로 옮겨 둡니다.</li>
+  </ul>
+
+  <h3>새 판</h3>
+  <p>새 판이 나오면 런처가 켤 때 스스로 받아 바꿉니다. 바꾸는 동안 런처가 잠시 닫혔다가 다시 켜집니다. 이 페이지의 링크와 SHA-256 값도 판이 바뀔 때 함께 고칩니다.</p>
+
+  <h3>파일 저장소에 닿지 못할 때</h3>
+  <p>런처가 파일 저장소에 닿지 못하면 창에 그 내용이 보입니다. 인터넷 연결을 확인한 뒤 [게임 시작]을 다시 눌러 주세요. 계속 안 되면 이 페이지에서 런처를 새로 받아 주세요.</p>
+
+  <h2 id="invite">초대 코드</h2>
+  <ul>
+    <li><strong>토끼밸리 런처는 운영진에게 받은 초대 코드를 넣어야 쓸 수 있습니다.</strong> 코드를 넣기 전에는 [게임 시작] 자리에 [초대 코드 입력]이 있고, 런처는 마이크로소프트 로그인 말고는 어디에도 연결하지 않습니다.</li>
+    <li>초대 코드는 토끼밸리 디스코드에서 운영진에게 개인 메시지로 요청해 주세요. 받은 코드는 다른 사람과 나누지 말아 주세요.</li>
+    <li>넣은 코드는 이 PC의 이 Windows 사용자만 풀 수 있게 잠가 두고, PC 밖으로 보내지 않습니다.</li>
+    <li>코드가 틀렸거나 더 쓸 수 없게 된 코드이면 런처가 알려 줍니다. 그럴 때는 운영진에게 물어봐 주세요.</li>
+  </ul>
+
+  <h2 id="old">예전 토끼밸리 런처를 쓰던 분께</h2>
+  <ul>
+    <li>예전 토끼밸리 런처(1.2.0 이하)는 더 쓸 수 없습니다. 켜면 "런처를 새로 받아 주세요"라는 글을 보이고 파일을 받지 않습니다.</li>
+    <li>이 페이지에서 새 런처를 받아 깔고, 가지고 있던 초대 코드를 새 런처에 <strong>다시 넣어 주세요.</strong> 두 런처는 넣어 둔 코드를 서로 읽지 못합니다.</li>
+    <li>게임 파일은 새 런처가 새 폴더에 다시 받습니다(약 900MB).</li>
+    <li>키 설정은 새 런처의 설정 → 마인크래프트 탭에서 [폴더 고르기]로 예전 게임 폴더(기본은 <code>%APPDATA%\TokkiValleyLauncher\game</code>)를 고르면 가져올 수 있습니다.</li>
+    <li>예전 런처의 폴더 <code>%APPDATA%\TokkiValleyLauncher\</code>와 마인크래프트 공식 런처의 "토끼밸리" 설치(프로필)는 새 런처가 쓰지 않으므로 지워도 됩니다. 지울지는 직접 정해 주세요. 남길 스크린샷이 있으면 먼저 옮겨 두세요.</li>
+  </ul>
 
   <h2>런처가 하지 않는 일</h2>
   <ul>
-    <li>로그인, 정품 확인, 라이선스 확인을 건너뛰거나 끄지 않습니다. 토끼밸리 서버는 정품 인증(online mode)을 켠 채 운영합니다.</li>
-    <li>토큰을 토끼밸리 운영자에게 보내지 않습니다. 토큰은 플레이어의 PC에만 있습니다.</li>
+    <li>비밀번호를 받지 않습니다. 로그인은 마이크로소프트의 로그인 화면에서 합니다.</li>
+    <li>로그인에서 받은 토큰은 플레이어의 PC에만 잠가 두고, 토끼밸리 운영진에게 보내지 않습니다.</li>
+    <li>로그인과 정품 확인을 건너뛰거나 끄지 않습니다.</li>
     <li>사용 통계, 광고, 추적이 없습니다.</li>
     <li>계정 그림 사이트나 디스코드로 정보를 보내지 않습니다(둘 다 꺼 둠).</li>
+    <li>자동 시작과 서비스를 만들지 않습니다.</li>
   </ul>
   <p>무엇을 PC에 두고 무엇을 어디로 보내는지는 <a href="privacy/">개인정보 처리 안내</a>에 있습니다.</p>
+
+  <h2 id="without">런처 없이 들어오기</h2>
+  <p>런처를 쓰지 않아도 됩니다. 런처 없이 들어오려면 토끼밸리 디스코드에서 운영진에게 개인 메시지로 파일 묶음을 요청해 주세요.</p>
 
   <h2>만든 사람과 연락</h2>
   <ul>
     <li>운영: Lazy_Bit</li>
-    <li>문의: <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues (github.com/lazy-bit-dev/tokkivalley/issues)</a></li>
+    <li>문의: 토끼밸리 디스코드에서 운영진에게 개인 메시지, 또는 <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues (github.com/lazy-bit-dev/tokkivalley/issues)</a></li>
   </ul>
-
-  <h2>바탕과 라이선스</h2>
-  <p>토끼밸리 런처는 Daniel Scalzi의 Helios Launcher를 바탕으로 하고, peunsu의 MRS Launcher의 한국어 작업을 이어 씁니다(두 저장소 모두 MIT 라이선스). helios-core(LGPL-3.0), Pretendard 글꼴(길형진, SIL Open Font License 1.1), Electron을 씁니다. 라이선스 글은 설치 폴더의 <code>licenses</code> 폴더에 있습니다.</p>
 
   <h2>이용 조건</h2>
   <ul>
-    <li>런처는 있는 그대로 제공됩니다(MIT 라이선스). 런처를 쓰다 생긴 문제는 토끼밸리 운영자에게 문의해 주세요.</li>
+    <li>런처는 있는 그대로 제공됩니다. 런처를 쓰다 생긴 문제는 토끼밸리 운영진에게 문의해 주세요.</li>
     <li>마이크로소프트와 모장은 이 런처를 만들거나 승인하거나 지원하지 않으며, 이 런처의 사용에 책임이 없습니다.</li>
     <li>마인크래프트의 사용은 마인크래프트 최종 사용자 라이선스 계약(EULA)과 마이크로소프트 서비스 계약을 따릅니다.</li>
   </ul>
 
   <section class="summary-en" lang="en" aria-labelledby="en-h">
     <h2 id="en-h">English summary</h2>
-    <p><strong>TokkiValley Launcher</strong> is a small Windows launcher for TokkiValley, a private, whitelisted Minecraft: Java Edition server (1.20.1, Forge) played by a group of friends. It is based on the open-source Helios Launcher (MIT).</p>
+    <p><strong>TokkiValley Launcher</strong> is a small Windows launcher for TokkiValley, a private Minecraft: Java Edition server (1.20.1, Forge) played by a group of friends.</p>
     <ul>
-      <li>Players sign in with their own Microsoft account on Microsoft's sign-in page, shown in a window inside the launcher. The launcher never sees or stores passwords.</li>
-      <li>It gets a Minecraft access token through the official Xbox Live and Minecraft services flow and checks that the account owns Minecraft: Java Edition before starting the game.</li>
-      <li>On first run it downloads the Java runtime and Minecraft 1.20.1 files from Mojang and installs Forge with the official Forge installer. It keeps the server's mod files in sync from our file storage and Modrinth, and verifies them against a signed list and hashes.</li>
-      <li>It does not bypass or disable authentication, ownership or license checks. The server runs in online mode.</li>
-      <li>Tokens stay on the player's PC and are never sent to us. No analytics, ads or tracking.</li>
-      <li>Operator: Lazy_Bit · Contact: <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues</a> · Privacy notice: <a href="https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/">https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/</a></li>
+      <li>Players sign in with their own Microsoft account on Microsoft's sign-in page, shown in a window inside the launcher. The launcher never sees passwords. Tokens are locked on the player's PC and never sent to us.</li>
+      <li>It works only after the player enters an invite code given by the operators. Until a code is entered, it connects to nothing except Microsoft sign-in.</li>
+      <li>On "Start game" it downloads the server's files, Mojang's Java 17 runtime and Minecraft files, installs Forge with the official Forge installer, and starts the game. Files are placed only after their size and SHA-256 match a list we signed. The official Minecraft Launcher is not needed.</li>
+      <li>It does not bypass or disable authentication or ownership checks. No analytics, ads or tracking. New versions are downloaded and installed by the launcher itself.</li>
+      <li>Windows 10 and 11 (64-bit), no administrator rights. The installer is not code-signed. SHA-256 of TokkiValleyLauncher-setup-2.0.1.exe: <code>c1192ddea3af71991920248196570655573dd5b2e113851c6e6baf0a39ce08ab</code></li>
+      <li>Operator: Lazy_Bit · Contact: a direct message to the operators on the TokkiValley Discord, or <a href="https://github.com/lazy-bit-dev/tokkivalley/issues">GitHub Issues</a> · Privacy notice: <a href="https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/">https://lazy-bit-dev.github.io/tokkivalley/launcher/privacy/</a></li>
     </ul>
     <p><strong>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</strong> Microsoft and Mojang are not responsible for this launcher.</p>
   </section>
